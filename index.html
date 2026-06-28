@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vias e Veículos - Portal de Trânsito e Transportes</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <!-- Link do CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Ícones (FontAwesome) Atualizados para a versão mais recente (6.5.1) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- TOPO DO SITE (Header com Fundo Claro para destacar o Logo) -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logoviaseveiculos.png" alt="Logo Vias e Veículos">
+                </a>
+            </div>
+            
+            <!-- Menu de Navegação Principal -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BARRA DE MODAIS (Links Tipo Âncora) -->
+    <div class="modais-bar">
+        <div class="container">
+            <span>Ir para Modal:</span>
+            <a href="#modal-rodoviario"><i class="fa-solid fa-road"></i> Rodoviário</a>
+            <a href="#modal-ferroviario"><i class="fa-solid fa-train"></i> Ferroviário</a>
+            <a href="#modal-aeroviario"><i class="fa-solid fa-plane"></i> Aeroviário</a>
+            <a href="#modal-aquaviario"><i class="fa-solid fa-ship"></i> Aquaviário</a>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL (Estilo Portal) -->
+    <main class="container portal-grid">
+        
+        <!-- BANNER DE PUBLICIDADE / TRABALHO -->
+        <div class="ad-banner-container">
+                <img src="bannerviaseveiculos.png" alt="Banner Vias e Veículos">
+        </div>
+
+        <!-- MANCHETE PRINCIPAL (Destaque do Dia) -->
+        <section class="top-news">
+            <article class="main-highlight">
+                <span class="badge badge-general">Destaque Geral</span>
+                <h2><a href="noticia-exemplo.html">A Integração dos 4 Modais: O Futuro do Trânsito de Pessoas e Cargas no Brasil</a></h2>
+                <p>Análise completa aponta como a conectividade entre rodovias, ferrovias, hidrovias e aeroportos pode reduzir os custos de logística em até 25% na próxima década.</p>
+            </article>
+            <div class="secondary-highlights">
+                <article class="sub-highlight">
+                    <span class="badge badge-tech">Tecnologia</span>
+                    <h3><a href="#">Sistemas de IA começam a monitorar fluxo de cargas em tempo real</a></h3>
+                </article>
+                <article class="sub-highlight">
+                    <span class="badge badge-seg">Segurança</span>
+                    <h3><a href="#">Novas campanhas de Segurança Viária focam na proteção de pedestres</a></h3>
+                </article>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- ================= SEÇÃO: MODAL RODOVIÁRIO ================= -->
+        <section id="modal-rodoviario" class="modal-section border-rodoviario">
+            <h2 class="modal-title"><i class="fa-solid fa-road"></i> Modal Rodoviário</h2>
+            <div class="grid-3-columns">
+                <div class="card">
+                    <span class="category">Notícias</span>
+                    <h4><a href="#">Principais rodovias do país recebem novos investimentos em sinalização</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Código de Trânsito Brasileiro</span>
+                    <h4><a href="#">Mudanças na pontuação da CNH: O que motoristas profissionais precisam saber</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Transporte de Produtos Perigosos</span>
+                    <h4><a href="#">Fiscalização intensifica checagem de cargas químicas nas principais rotas estaduais</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Resoluções Contran</span>
+                    <h4><a href="#">Nova resolução altera regras para amarração de cargas em caminhões abertos</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Portarias Denatran</span>
+                    <h4><a href="#">Denatran homologa novos modelos de radares de velocidade média</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Sinalização</span>
+                    <h4><a href="#">Guia completo sobre as novas placas de sinalização de turismo e serviços</a></h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO: MODAL FERROVIÁRIO ================= -->
+        <section id="modal-ferroviario" class="modal-section border-ferroviario">
+            <h2 class="modal-title"><i class="fa-solid fa-train"></i> Modal Ferroviário</h2>
+            <div class="grid-3-columns">
+                <div class="card">
+                    <span class="category">Análises</span>
+                    <h4><a href="#">O crescimento do transporte ferroviário de grãos no escoamento da safra</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Ensino</span>
+                    <h4><a href="#">Abertas as inscrições para o curso de Engenharia de Infraestrutura Ferroviária</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Normas</span>
+                    <h4><a href="#">Novas diretrizes técnicas para manutenção preventiva de trilhos e dormentes</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Curiosidades</span>
+                    <h4><a href="#">Como os trens modernos conseguem subir inclinações acentuadas sem derrapar?</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Segurança Viária</span>
+                    <h4><a href="#">Campanha nacional alerta para os riscos em passagens em nível de ferrovias</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Podcast (Spotify)</span>
+                    <h4><a href="#">#Ep 12: O renascimento das ferrovias de passageiros no Brasil</a></h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO: MODAL AEROVIÁRIO ================= -->
+        <section id="modal-aeroviario" class="modal-section border-aeroviario">
+            <h2 class="modal-title"><i class="fa-solid fa-plane"></i> Modal Aeroviário</h2>
+            <div class="grid-3-columns">
+                <div class="card">
+                    <span class="category">Tecnologia</span>
+                    <h4><a href="#">Torres de controle digitais e remotas começam a operar em aeroportos do país</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Legislação</span>
+                    <h4><a href="#">Novas tarifas e regras de segurança para o despacho de cargas biológicas aéreas</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Vídeos (Youtube)</span>
+                    <h4><a href="#">Assista: Por dentro do terminal de cargas aéreas mais movimentado da América Latina</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Ebooks</span>
+                    <h4><a href="#">Baixe o Guia: Gerenciamento de crise e segurança operacional na aviação</a></h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO: MODAL AQUAVIÁRIO ================= -->
+        <section id="modal-aquaviario" class="modal-section border-aquaviario">
+            <h2 class="modal-title"><i class="fa-solid fa-ship"></i> Modal Aquaviário</h2>
+            <div class="grid-3-columns">
+                <div class="card">
+                    <span class="category">Viagens</span>
+                    <h4><a href="#">A expansão das hidrovias interiores e o turismo náutico sustentável</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Competições</span>
+                    <h4><a href="#">Regata internacional de logística naval desafia estudantes a otimizar rotas</a></h4>
+                </div>
+                <div class="card">
+                    <span class="category">Segurança</span>
+                    <h4><a href="#">Protocolos internacionais de contenção de vazamentos em portos e mares</a></h4>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ DO SITE (Footer com Redes Sociais e Contato) -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            
+            <div class="footer-about" id="sobre">
+                <h3>Sobre o Vias e Veículos</h3>
+                <p>Um portal dinâmico dedicado ao trânsito de pessoas, veículos e cargas. Cobrimos de forma integrada os modais Rodoviário, Ferroviário, Aeroviário e Aquaviário com atualizações diuturnas.</p>
+            </div>
+
+            <div class="footer-portfolio" id="portfolio">
+                <h3>Portfólio</h3>
+                <ul>
+                    <li><a href="#">Consultoria Técnica</a></li>
+                    <li><a href="#">Análise de Dados de Tráfego</a></li>
+                    <li><a href="#">Treinamentos In-Company</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact" id="contato">
+                <h3>Contato</h3>
+                <p>E-mail: <a href="mailto:info@viaseveiculos.com.br">info@viaseveiculos.com.br</a></p>
+                <p>Website: <a href="http://www.viaseveiculos.com.br" target="_blank">www.viaseveiculos.com.br</a></p>
+            </div>
+
+            <div class="footer-socials">
+                <h3>Siga Nossas Redes</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/viaseveiculos" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/viaseveiculos" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.threads.com/@viaseveiculos" target="_blank" title="Threads"><i class="fa-brands fa-threads"></i></a>
+                    <a href="https://x.com/viaseveiculos" target="_blank" title="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.youtube.com/@viaseveiculos" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.spotify.com/br-pt/viaseveiculos/" target="_blank" title="Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    <a href="https://whatsapp.com/channel/0029Vb2uFWT2975AgjtvhT3C" target="_blank" title="Canal WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://t.me/viaseveiculoscanal" target="_blank" title="Canal Telegram"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Vias e Veículos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
